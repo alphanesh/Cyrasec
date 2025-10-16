@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CYRASEC – AI Web Security</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Orbitron', sans-serif; background: #0f0f1a; color: #ffffff; scroll-behavior: smooth; }
+    nav { background-color: #1f2937; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); }
+    nav h1 { margin: 0; font-size: 1.5em; background: linear-gradient(90deg, #a855f7, #ef4444); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .menu-toggle { display: none; flex-direction: column; cursor: pointer; }
+    .menu-toggle span { height: 3px; width: 25px; background-color: #cbd5e1; margin: 4px 0; transition: 0.4s; }
+    nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+    nav ul li a { text-decoration: none; color: #cbd5e1; font-size: 1em; transition: color 0.3s; }
+    nav ul li a:hover { color: #38bdf8; }
+    @media (max-width: 768px) {
+      .menu-toggle { display: flex; }
+      nav ul { position: absolute; top: 65px; left: -100%; flex-direction: column; background-color: #1f2937; width: 100%; transition: 0.5s; }
+      nav ul.show { left: 0; }
+      nav ul li { text-align: center; padding: 15px 0; }
+    }
+    header { position: relative; height: 100vh; overflow: hidden; }
+    header video { position: absolute; top: 0; left: 0; min-width: 100%; min-height: 100%; object-fit: cover; z-index: 0; opacity: 0.3; }
+    .header-content { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+    .header-content h1 { font-size: 3.8em; background: linear-gradient(90deg, #a855f7, #ef4444); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 20px; }
+    .header-content p { font-size: 1.2em; color: #cbd5e1; max-width: 600px; }
+    a.cta-button { margin-top: 40px; padding: 14px 36px; background-color: #38bdf8; color: #0f0f1a; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1em; }
+    section { padding: 80px 20px; max-width: 960px; margin: auto; text-align: center; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-top: 40px; }
+    .feature-box { background-color: #1a1a2e; padding: 30px; border-radius: 10px; box-shadow: 0 0 20px rgba(56, 189, 248, 0.1); }
+    .feature-box h3 { color: #38bdf8; margin-bottom: 10px; }
+    .feature-box p { font-size: 0.95em; color: #94a3b8; }
+    .contact-form { margin-top: 60px; text-align: left; }
+    .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin-bottom: 15px; background-color: #1f2937; color: #ffffff; border: none; border-radius: 6px; font-size: 1em; }
+    .contact-form button { background-color: #38bdf8; color: #0f0f1a; padding: 12px 24px; border: none; border-radius: 6px; font-size: 1em; cursor: pointer; }
+    footer { padding: 30px 20px; text-align: center; background-color: #0f0f1a; color: #64748b; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>CYRASEC</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <video autoplay muted loop>
+      <source src="https://media.istockphoto.com/id/2156004528/video/4k-future-ai-technology-innovation-background.mp4?b=1&s=192_srp&k=20&c=l3zxBCOmHSXBeBKjtnE_sLtOzzHIQ-9bjm6WXFBMQOY=" type="video/mp4">
+    </video>
+    <div class="header-content">
+      <h1>Welcome to CYRASEC</h1>
+      <p>Your intelligent partner for website security, threat detection, and simple AI-powered reporting.</p>
+      <a href="#contact" class="cta-button">Request a Free Scan</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About CYRASEC</h2>
+    <p>
+      CYRASEC is an independent AI-powered web security service founded in Malaysia, with a mission to help businesses of all sizes protect their online presence.<br><br>
+      Our platform leverages trusted open-source scanning tools, including Nuclei, combined with advanced AI-based analysis and manual review to deliver accurate, actionable insights.<br><br>
+      We currently serve the Malaysian market with a strong focus on quality and trust, while building the foundation to expand CYRASEC's reach globally in the future.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2>Why Choose CYRASEC?</h2>
+    <p>We combine high-performance vulnerability scanning with real-time AI analysis to help you stay secure without lifting a finger.</p>
+    <div class="features">
+      <div class="feature-box">
+        <h3>Autonomous Scanning</h3>
+        <p>Our system detects misconfigurations, vulnerabilities, and weaknesses automatically.</p>
+      </div>
+      <div class="feature-box">
+        <h3>AI Explanation</h3>
+        <p>Scan results are translated into human-readable advice tailored to business owners.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Live Alerts</h3>
+        <p>Receive timely updates when something goes wrong or your site becomes vulnerable.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Trusted for Malaysia</h3>
+        <p>Locally relevant, efficient, and built for small business owners and developers alike.</p>
+      </div>
+    </div>
+
+    <div class="contact-form" id="contact">
+      <h2 style="text-align:center; color:#60a5fa;">Scan Request Form</h2>
+      <form action="https://formsubmit.co/cyradvsior@gmail.com" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="website" placeholder="Website URL to Scan" required>
+        <textarea name="message" placeholder="Additional Notes (optional)" rows="4"></textarea>
+        <input type="hidden" name="_email" value="cyradvsior@gmail.com">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New Scan Request - CYRASEC">
+        <input type="hidden" name="_template" value="box">
+        <button type="submit">Submit Request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    
+    &copy; 2025 CYRASEC. Securing your digital frontier.<br>
+    📩 Contact us directly at <a href="mailto:cyradvsior@gmail.com" style="color:#38bdf8;">cyradvsior@gmail.com</a> for any questions or business inquiries.
+    
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

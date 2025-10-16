@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>CYRASEC Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    h1 { margin-bottom: 0.25rem; }
+    .meta { color: #555; margin-bottom: 1rem; }
+    pre { background: #f6f8fa; padding: 1rem; border-radius: 8px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>CYRASEC Report</h1>
+  <div class="meta">Generated: <span id="gen-ts"></span></div>
+  <h2>Summary</h2>
+  <p>Paste or programmatically inject your scan summary here.</p>
+  <h2>Raw Output</h2>
+  <pre id="raw-output">No data yet.</pre>
+  <script>
+    document.getElementById('gen-ts').textContent = new Date().toISOString();
+  </script>
+</body>
+</html>
